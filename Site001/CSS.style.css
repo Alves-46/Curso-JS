@@ -1,0 +1,33 @@
+body {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.button {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: #ffffff;
+  color: #000000;
+  padding: 15px 15px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: rgb(230, 230, 230);
+}
+ .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
